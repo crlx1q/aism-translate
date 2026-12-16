@@ -8,3 +8,14 @@
 !package-lock.json
 !public/
 !public/**
+
+# Flutter application source
+!myapp/
+!myapp/**
+myapp/**/.env*
+myapp/**/key.properties
+myapp/**/local.properties
+myapp/**/*.keystore
+myapp/**/*.jks
+myapp/**/*.apk
+myapp/**/*.aab
